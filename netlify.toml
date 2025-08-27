@@ -1,0 +1,6 @@
+[build]
+  publish = "public"   # یا هر پوشه‌ای که خروجی سایتت هست
+  functions = "netlify/functions"
+
+[template.environment]
+  DATABASE_URL = "postgresql://neondb_owner:npg_ZPsqD6AG5OVK@ep-quiet-base-a9vxlc7n-pooler.gwc.azure.neon.tech/Media-and-Digital-Event?sslmode=require&channel_binding=require"
